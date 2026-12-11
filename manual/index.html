@@ -164,7 +164,10 @@
           <p>SWAROOP uses six tracks. A track is the selectable part used for its own sound, sequencing and track-level settings. The track matrix is the overview for accessing the six-part workspace.</p>
           <table class="manual-table"><thead><tr><th>Track</th><th>Role</th></tr></thead><tbody><tr><td>Track 1</td><td>Independent track; also selected by a normal EFX press.</td></tr><tr><td>Tracks 2–6</td><td>Independent track slots within the six-track structure.</td></tr></tbody></table>
           <p>Track-specific sound assignments, mute-state indication, volume, pan, octave and other per-track parameters will be listed with their exact page paths and ranges after verification against the release build.</p>
-        </div></article>
+        
+          <h3>DRUM subtracks</h3><p>In the inherited Bigorna architecture, a DRUM track can contain subtracks ST-A to ST-D. Each subtrack has its own sound and step lane; the parent track's mute and sidechain affect the group. Holding a track button and pressing WHITE KEY 1–4 selects ST-A–ST-D. The available subtrack count is shared across the six tracks, so not every DRUM track can necessarily hold four parts at once. Verify the exact allocation and mute gestures in SWAROOP Build 137.</p>
+          <h3>Track and subtrack copy</h3><p>Bigorna documents SHIFT + a track button held for 0.8 seconds, then released, to copy a track; repeating the gesture on another track pastes it. A DRUM subtrack can be copied by holding its parent track button and its white-key selector for 0.8 seconds, then pasting to another subtrack. The inherited copy includes steps, locks, sound settings and track parameters, but not loops or mute states. Confirm the SWAROOP copy scope before using it to duplicate a performance setup.</p>
+          <h3>Sound generation</h3><p>Bigorna's HOME generates a sound recipe for the selected engine; SHIFT + HOME generates another sound in the same family, while SHIFT + PRESETS moves between sound families. The GEN LOCK session setting can prevent sound regeneration during performance. Confirm that SWAROOP retains these sound-generation controls and the GEN LOCK setting on Build 137.</p></div></article>
 
         <article class="manual-chapter" id="sequencer"><div class="chapter-no">05</div><div>
           <p class="chapter-kicker">PATTERN WORKFLOW</p><h2>PATTERNS & SEQUENCER</h2>
@@ -270,7 +273,7 @@
 
         <article class="manual-chapter" id="effects"><div class="chapter-no">11</div><div>
           <p class="chapter-kicker">EFFECT PROCESSING</p><h2>EFFECTS</h2>
-          <p>The established K1–K4 knob page assignments include Delay and Reverb on K3 and K4. Other effect pages, routing, send levels, chorus behaviour and performance-effect controls require build-specific verification.</p>
+          <p>The established SWAROOP knob assignments are K1 FILTER, K2 RESONANCE, K3 DELAY and K4 REVERB. These are the four dedicated knob functions; do not replace them with Bigorna's original filter-frequency / resonance / delay-send / reverb-send mapping. Other effect pages, routing, send levels, chorus behaviour and performance-effect controls require build-specific verification.</p>
           <div class="note-panel"><b>VERIFY ON BUILD</b><p>Only document effect names, button combinations, parameter ranges and simultaneous-operation rules after confirming them on the target firmware. This avoids mixing features from other FM-1 firmware projects into SWAROOP.</p></div>
         </div></article>
 
