@@ -4,31 +4,181 @@
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#073b43">
   <link rel="icon" type="image/png" href="../Swaroop%20Firmware%20Logo.png">
-  <meta name="description" content="The SWAROOP digital user manual.">
-  <title>SWAROOP Manual — Instrument Guide</title>
+  <meta name="description" content="SWAROOP FM-1 firmware technical user manual: controls, button combinations, sequencing, sound design and performance workflows.">
+  <title>SWAROOP Manual — Technical Reference</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../styles.css"><link rel="stylesheet" href="manual.css">
   <script src="../app.js" defer></script>
 </head>
 <body class="manual-page">
-  <div class="announcement"><span class="status-dot"></span> SWAROOP / DOCUMENTATION <span class="announcement-sep">/</span> DIGITAL USER MANUAL</div>
+  <div class="announcement"><span class="status-dot"></span> SWAROOP / DOCUMENTATION <span class="announcement-sep">/</span> TECHNICAL USER MANUAL</div>
   <header class="site-header"><a class="brand-logo" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button><nav class="main-nav"><a href="../#system">THE SYSTEM</a><a href="../#features">FEATURES</a><a href="./">MANUAL</a></nav><a class="header-link" href="../">BACK TO PORTAL ↗</a></header>
   <main>
-    <section class="manual-hero"><div class="manual-hero-meta"><span>DOCUMENTATION / REV 01</span><span>FM-1 PLATFORM</span></div><p class="eyebrow"><span>USER GUIDE</span> SYSTEM REFERENCE</p><h1>THE<br>INSTRUMENT<br><em>MANUAL.</em></h1><p class="manual-lead">A practical guide to the SWAROOP sound design and live performance system. Understand the architecture, prepare your patterns, and take control of the instrument.</p><div class="manual-hero-bottom"><span>SWAROOP / FIELD GUIDE</span><span>CONTENTS BELOW ↓</span></div></section>
+    <section class="manual-hero">
+      <div class="manual-hero-meta"><span>TECHNICAL REFERENCE / REV 02</span><span>FM-1 / SWAROOP</span></div>
+      <p class="eyebrow"><span>USER MANUAL</span> BUTTONS · WORKFLOWS · REFERENCE</p>
+      <h1>OPERATE<br>THE<br><em>INSTRUMENT.</em></h1>
+      <p class="manual-lead">A text-first operating reference for SWAROOP. Find a control, follow a button sequence, understand the workflow and check which firmware features are available in your build.</p>
+      <div class="manual-hero-bottom"><span>SWAROOP / TECHNICAL MANUAL</span><span>USE THE CONTENTS TO NAVIGATE ↓</span></div>
+    </section>
     <section class="manual-content">
-      <aside class="manual-index"><p class="index-label">IN THIS MANUAL</p><a href="#start">00 / START HERE</a><a href="#system">01 / SYSTEM OVERVIEW</a><a href="#patterns">02 / PATTERNS & TRACKS</a><a href="#kits">03 / KIT A / KIT B</a><a href="#morph">04 / LIVE MORPH</a><a href="#break-lfo">05 / BREAK LFO</a><a href="#editor">06 / EDITOR & HARDWARE</a><a href="#credits">07 / CREDITS</a></aside>
+      <aside class="manual-index">
+        <p class="index-label">MANUAL CONTENTS</p>
+        <a href="#read-first">00 / READ FIRST</a>
+        <a href="#specification">01 / SYSTEM SPECIFICATION</a>
+        <a href="#controls">02 / CONTROLS & BUTTONS</a>
+        <a href="#navigation">03 / NAVIGATION</a>
+        <a href="#tracks">04 / TRACKS</a>
+        <a href="#sequencer">05 / PATTERNS & SEQUENCER</a>
+        <a href="#sound">06 / SOUND & KNOBS</a>
+        <a href="#kits">07 / KIT A / KIT B</a>
+        <a href="#morph">08 / LIVE MORPH</a>
+        <a href="#lfo">09 / LFO SYSTEM</a>
+        <a href="#break-lfo">10 / BREAK LFO</a>
+        <a href="#effects">11 / EFFECTS</a>
+        <a href="#editor">12 / WEB EDITOR</a>
+        <a href="#versions">13 / BUILD STATUS</a>
+        <a href="#troubleshooting">14 / TROUBLESHOOTING</a>
+        <a href="#credits">15 / CREDITS</a>
+      </aside>
       <div class="manual-chapters">
-        <article class="manual-chapter" id="start"><div class="chapter-no">00</div><div><p class="chapter-kicker">ORIENTATION</p><h2>START HERE</h2><p>SWAROOP is an independent FM-1 firmware project focused on synthesis, rhythmic construction, sound design and live performance. This manual is the working reference for the instrument. It will grow alongside verified firmware behaviour and released builds.</p><div class="note-panel"><b>DOCUMENT STATUS</b><p>This is the initial manual framework. Detailed button combinations, parameter ranges, menu paths and screen-by-screen instructions will be added only after they are verified against the corresponding hardware build.</p></div></div></article>
-        <article class="manual-chapter" id="system"><div class="chapter-no">01</div><div><p class="chapter-kicker">FOUNDATION</p><h2>SYSTEM OVERVIEW</h2><p>The instrument is organised around six tracks and the original Bigorna 16-step pattern architecture. Each session contains exactly 16 saved patterns. SWAROOP retains the underlying project lineage while developing its own performance and sound-design workflow.</p><div class="spec-grid"><div><span>TRACKS</span><b>06</b></div><div><span>PATTERN LENGTH</span><b>16 STEPS</b></div><div><span>SAVED PATTERNS / SESSION</span><b>16</b></div><div><span>PLATFORM</span><b>FM-1</b></div></div></div></article>
-        <article class="manual-chapter" id="patterns"><div class="chapter-no">02</div><div><p class="chapter-kicker">RHYTHM & STRUCTURE</p><h2>PATTERNS & TRACKS</h2><p>Use the six-track structure to build interlocking rhythmic and tonal parts. The pattern system follows the established 16-step architecture; this manual will document the exact track controls, sequencing options, saving behaviour and navigation as they are confirmed on the released firmware.</p><div class="manual-callout"><span>REFERENCE RULE</span><p>SWAROOP does not use the proposed 64-step / four-page pattern expansion. The specification remains 16 steps per pattern.</p></div></div></article>
-        <article class="manual-chapter" id="kits"><div class="chapter-no">03</div><div><p class="chapter-kicker">SOUND PROGRAMMING</p><h2>KIT A / KIT B</h2><p>The A and B kit destinations provide the two sound states used by the live morph system. Prepare the source and destination kits as part of the programming workflow, then use the hardware performance controls to move between them.</p><div class="chapter-graphic kit-graphic"><div><span>KIT A</span><b>A</b><small>SOURCE STATE</small></div><i>↔</i><div><span>KIT B</span><b>B</b><small>DESTINATION STATE</small></div></div></div></article>
-        <article class="manual-chapter" id="morph"><div class="chapter-no">04</div><div><p class="chapter-kicker">HARDWARE PERFORMANCE</p><h2>LIVE MORPH</h2><p>Live Morph is the dedicated hardware performance page for transitioning between Kit A and Kit B. The morph amount controls the position between the two destinations while the sequence is running.</p><div class="morph-scale"><div class="morph-labels"><span>A / 0%</span><span>MORPH AMOUNT</span><span>B / 100%</span></div><div class="morph-track"><i></i></div><p>Illustrative control concept — exact screen layout and control assignments are build-specific.</p></div><div class="note-panel"><b>HARDWARE-ONLY PERFORMANCE</b><p>The web editor is intended for programming sequences, Kit A/B sounds and modulation. Live A/B performance morphing, saving intermediate morph states and pattern chaining are hardware workflows and are not exposed as web-editor features.</p></div></div></article>
-        <article class="manual-chapter" id="break-lfo"><div class="chapter-no">05</div><div><p class="chapter-kicker">RHYTHMIC MODULATION</p><h2>BREAK LFO</h2><p>Break LFO adds a modulation layer for rhythmic break behaviour. Its waveform choices include Sample & Hold, Random, Drift, Square, Sine and Triangle. Destinations can address the whole pattern or an individual track, with duration and repeat/probability controls shaping how often the break is applied.</p><div class="spec-grid"><div><span>WAVEFORMS</span><b>SIX MODES</b></div><div><span>DESTINATION</span><b>WHOLE / TRACK</b></div><div><span>DURATION</span><b>½–4 BARS</b></div><div><span>PROBABILITY</span><b>PEAK-BASED</b></div></div><p class="small-note">Break LFO details must be read against the specific firmware build. This overview does not imply that every development feature is present in every public release.</p></div></article>
-        <article class="manual-chapter" id="editor"><div class="chapter-no">06</div><div><p class="chapter-kicker">WORKFLOW BOUNDARIES</p><h2>EDITOR & HARDWARE</h2><p>SWAROOP separates preparation from performance. The editor supports programming tasks; the FM-1 hardware remains the place for the live performance workflow.</p><div class="workflow-table"><div class="workflow-head"><span>CAPABILITY</span><span>EDITOR</span><span>HARDWARE</span></div><div><span>Sequence programming</span><b>YES</b><b>YES</b></div><div><span>Kit A / B sound editing</span><b>YES</b><b>YES</b></div><div><span>Modulation programming</span><b>YES</b><b>YES</b></div><div><span>Live A / B morph performance</span><b>—</b><b>YES</b></div><div><span>Intermediate morph-state saving</span><b>—</b><b>YES</b></div><div><span>Pattern chaining / Song Mode</span><b>—</b><b>YES</b></div></div></div></article>
-        <article class="manual-chapter" id="credits"><div class="chapter-no">07</div><div><p class="chapter-kicker">PROJECT LINEAGE</p><h2>CREDITS</h2><p>SWAROOP builds on the original Bigorna project by Tornitor. The original work is acknowledged as the foundation; SWAROOP is an independent development with its own sound-design and live-performance direction.</p><p>Additional inspiration and reference points are credited in the relevant project documentation where applicable. Product names and trademarks belong to their respective owners.</p><a class="under-link" href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">VIEW FIRMWARE REPOSITORY ↗</a></div></article>
+        <article class="manual-chapter" id="read-first"><div class="chapter-no">00</div><div>
+          <p class="chapter-kicker">HOW TO USE THIS DOCUMENT</p><h2>READ FIRST</h2>
+          <p>This is the text-based operating manual for the SWAROOP FM-1 firmware project. It is organised around physical controls, button combinations and operating procedures rather than screen illustrations.</p>
+          <div class="note-panel"><b>DOCUMENTATION STATUS</b><p>Only behaviour established by the project specification or confirmed development notes is described as fact. A control assignment that still needs confirmation on the target hardware is labelled <strong>VERIFY ON BUILD</strong>. Do not assume that a development feature is present in every released firmware image.</p></div>
+          <h3>Terminology</h3><dl class="term-list"><dt>Short press</dt><dd>Press and release a control.</dd><dt>Long press / hold</dt><dd>Keep the control pressed for the stated duration. If no duration is given, the exact threshold must be checked on the installed build.</dd><dt>SHIFT + control</dt><dd>Hold SHIFT while pressing or holding the named control.</dd><dt>Active track</dt><dd>The track currently selected for editing or operation.</dd><dt>Session</dt><dd>The saved working set containing the session's patterns and associated data.</dd></dl>
+        </div></article>
+
+        <article class="manual-chapter" id="specification"><div class="chapter-no">01</div><div>
+          <p class="chapter-kicker">CORE ARCHITECTURE</p><h2>SYSTEM SPECIFICATION</h2>
+          <p>SWAROOP is an independent FM-1 firmware project for sound design, rhythmic construction and live performance. It builds on the original Bigorna project while developing a distinct workflow and performance system.</p>
+          <table class="manual-table"><tbody>
+            <tr><th>Hardware platform</th><td>FM-1</td></tr><tr><th>Track count</th><td>6 tracks</td></tr><tr><th>Pattern architecture</th><td>Original Bigorna 16-step pattern structure</td></tr><tr><th>Saved patterns per session</th><td>Exactly 16</td></tr><tr><th>Performance morph</th><td>Dedicated hardware Live Morph page</td></tr>
+          </tbody></table>
+          <div class="manual-callout"><span>ARCHITECTURE NOTE</span><p>SWAROOP does not use a 64-step / four-page pattern expansion. The defined pattern architecture remains 16 steps, with 16 saved patterns per session.</p></div>
+        </div></article>
+
+        <article class="manual-chapter" id="controls"><div class="chapter-no">02</div><div>
+          <p class="chapter-kicker">PHYSICAL INTERFACE</p><h2>CONTROLS & BUTTONS</h2>
+          <p>This section records button behaviour that has been explicitly established in the current project notes. Other FM-1 controls and their exact behaviour will be added after checking the target firmware build.</p>
+          <h3>Confirmed button actions</h3>
+          <table class="manual-table"><thead><tr><th>Control / gesture</th><th>Action</th><th>Condition</th></tr></thead><tbody>
+            <tr><td>EFX — short press</td><td>Selects Track 1 immediately.</td><td>Normal press.</td></tr>
+            <tr><td>EFX — long press</td><td>Opens the HOME / TRACK MATRIX access.</td><td>Long-press gesture.</td></tr>
+            <tr><td>Track button — hold</td><td>Soloes the active track.</td><td>MUTE mode must be active; hold duration is 1 second.</td></tr>
+            <tr><td>SHIFT + track-button hold</td><td>Copy / paste behaviour.</td><td>Exact copy-versus-paste selection sequence is build-specific and must be verified.</td></tr>
+            <tr><td>Track-button hold — 800 ms gesture</td><td>Reserved gesture introduced for the relevant navigation action.</td><td>SHIFT OFF and MUTE mode inactive. Exact action must be confirmed on the target build before use.</td></tr>
+          </tbody></table>
+          <div class="note-panel"><b>IMPORTANT — GESTURE CONTEXT</b><p>The same physical hold can have different meanings depending on SHIFT and MUTE state. Check the condition column before using a long press. Do not infer an action from the button name alone.</p></div>
+          <h3>Controls requiring full verification</h3>
+          <p>The complete control map—including HOME, SHIFT, MUTE, track buttons, encoder/knobs, transport controls and page-navigation controls—must be checked against the specific public build before this section is considered complete.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="navigation"><div class="chapter-no">03</div><div>
+          <p class="chapter-kicker">MOVING THROUGH THE INSTRUMENT</p><h2>NAVIGATION</h2>
+          <h3>HOME / TRACK MATRIX</h3><ol class="procedure"><li>Use the documented long-press gesture on EFX to access HOME / TRACK MATRIX.</li><li>Use the track-selection controls to choose the track to work on.</li><li>Use the relevant page controls to enter the required sound, modulation or performance page.</li></ol>
+          <div class="note-panel"><b>VERIFY ON BUILD</b><p>The exact page-to-page navigation sequence, encoder confirmation behaviour, back/exit gesture and menu focus rules are not fully specified here. They will be documented after hardware verification.</p></div>
+        </div></article>
+
+        <article class="manual-chapter" id="tracks"><div class="chapter-no">04</div><div>
+          <p class="chapter-kicker">SIX-PART WORKSPACE</p><h2>TRACKS</h2>
+          <p>SWAROOP uses six tracks. A track is the selectable part used for its own sound, sequencing and track-level settings. The track matrix is the overview for accessing the six-part workspace.</p>
+          <table class="manual-table"><thead><tr><th>Track</th><th>Role</th></tr></thead><tbody><tr><td>Track 1</td><td>Independent track; also selected by a normal EFX press.</td></tr><tr><td>Tracks 2–6</td><td>Independent track slots within the six-track structure.</td></tr></tbody></table>
+          <p>Track-specific sound assignments, mute-state indication, volume, pan, octave and other per-track parameters will be listed with their exact page paths and ranges after verification against the release build.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="sequencer"><div class="chapter-no">05</div><div>
+          <p class="chapter-kicker">PATTERN WORKFLOW</p><h2>PATTERNS & SEQUENCER</h2>
+          <p>The sequencer retains the original 16-step Bigorna pattern architecture. Each session contains exactly 16 saved patterns/presets.</p>
+          <table class="manual-table"><tbody><tr><th>Steps per pattern</th><td>16</td></tr><tr><th>Saved patterns per session</th><td>16</td></tr><tr><th>64-step pattern mode</th><td>Not part of the SWAROOP specification</td></tr><tr><th>Four-page pattern expansion</th><td>Not part of the SWAROOP specification</td></tr></tbody></table>
+          <h3>Pattern editing and storage</h3><p>Exact step-entry gestures, pattern selection, save/overwrite prompts, copy operations and session persistence must be documented from the released firmware. No unverified save gesture is stated in this manual.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="sound"><div class="chapter-no">06</div><div>
+          <p class="chapter-kicker">SYNTHESIS & PARAMETER CONTROL</p><h2>SOUND & KNOBS</h2>
+          <p>SWAROOP preserves the Bigorna synthesis foundation and its four-engine architecture. The complete engine parameter map, per-engine ranges and modulation destinations belong in the engine-specific reference tables.</p>
+          <h3>Established K1–K4 page assignments</h3>
+          <table class="manual-table"><thead><tr><th>Knob</th><th>Parameter</th></tr></thead><tbody><tr><td>K1</td><td>Filter</td></tr><tr><td>K2</td><td>Resonance</td></tr><tr><td>K3</td><td>Delay</td></tr><tr><td>K4</td><td>Reverb</td></tr></tbody></table>
+          <p>These are the established assignments for the dedicated knob pages. Parameter ranges, scaling, encoder acceleration and page-specific overrides are not specified here.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="kits"><div class="chapter-no">07</div><div>
+          <p class="chapter-kicker">SOUND STATES</p><h2>KIT A / KIT B</h2>
+          <p>Kit A and Kit B are the two sound destinations used by the Live Morph performance system. Prepare the two kit states as part of the programming workflow. The hardware morph page then provides the live transition between them.</p>
+          <h3>Programming boundary</h3><ul class="manual-list"><li>The web editor supports programming Kit A and Kit B sounds.</li><li>The hardware supports the Live Morph performance workflow.</li><li>Do not confuse editing the two endpoint kits with performing the transition between them.</li></ul>
+          <p>Exact kit load, copy, save and recall procedures require confirmation against the target firmware build.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="morph"><div class="chapter-no">08</div><div>
+          <p class="chapter-kicker">HARDWARE PERFORMANCE</p><h2>LIVE MORPH</h2>
+          <p>Live Morph is the dedicated hardware page for continuously transitioning between Kit A and Kit B. It is designed for use while the sequence is running.</p>
+          <h3>Conceptual control fields</h3>
+          <table class="manual-table"><tbody><tr><th>A destination</th><td>Kit A endpoint</td></tr><tr><th>B destination</th><td>Kit B endpoint</td></tr><tr><th>Morph amount</th><td>Position between the A and B destinations, represented as 0–100%</td></tr><tr><th>Morph indicator</th><td>Visual indication of the current morph position</td></tr></tbody></table>
+          <div class="note-panel"><b>HARDWARE ONLY</b><p>Live A/B morph performance, saving intermediate morph states and pattern chaining / Song Mode are hardware workflows. They must not be exposed as web-editor functions.</p></div>
+          <p>The exact knob assignments, save gesture and recall procedure for intermediate morph states must be confirmed against the relevant hardware build before being published as step-by-step instructions.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="lfo"><div class="chapter-no">09</div><div>
+          <p class="chapter-kicker">MODULATION</p><h2>LFO SYSTEM</h2>
+          <p>The project includes three LFO pages. The established development note is that LFO rate is shared across LFO 1–3, and the LFOs can be assigned to eligible destinations, including pitch.</p>
+          <table class="manual-table"><tbody><tr><th>LFO pages</th><td>LFO 1, LFO 2, LFO 3</td></tr><tr><th>Rate</th><td>Shared across LFO 1–3 (as recorded in the development specification)</td></tr><tr><th>Destination</th><td>Selectable modulation destination; exact eligible destination list is build-specific</td></tr></tbody></table>
+          <p>Waveform lists, rate units, depth ranges, phase/retrigger behaviour, destination scaling and save persistence need to be filled from the public firmware implementation.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="break-lfo"><div class="chapter-no">10</div><div>
+          <p class="chapter-kicker">RHYTHMIC MODULATION / DEVELOPMENT FEATURE</p><h2>BREAK LFO</h2>
+          <p>Break LFO is a dedicated rhythmic modulation concept for applying break behaviour to the whole pattern or a selected track. It is documented here as a development feature; its availability depends on the firmware image installed.</p>
+          <table class="manual-table"><thead><tr><th>Parameter</th><th>Defined options / behaviour</th></tr></thead><tbody>
+            <tr><td>Waveforms</td><td>Sample & Hold, Random, Drift, Square, Sine, Triangle</td></tr>
+            <tr><td>Destination</td><td>Whole Pattern, Track 1, Track 2, Track 3, Track 4, Track 5, Track 6</td></tr>
+            <tr><td>Duration</td><td>½ bar, 1 bar, 2 bars, 4 bars</td></tr>
+            <tr><td>Break repeat / probability</td><td>Probability control; ratio-style repeat options were also explored in development</td></tr>
+          </tbody></table>
+          <div class="note-panel"><b>PROBABILITY INTERPRETATION</b><p>The agreed probability model treats the control value as the maximum probability at the positive LFO peak. It is not the midpoint probability of the LFO sweep.</p></div>
+          <p><strong>Availability:</strong> Do not assume Break LFO is present in the public Build 136 firmware. Check the release notes for the exact build before following this section. Development overlays and private test builds are not equivalent to a public release.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="effects"><div class="chapter-no">11</div><div>
+          <p class="chapter-kicker">EFFECT PROCESSING</p><h2>EFFECTS</h2>
+          <p>The established K1–K4 knob page assignments include Delay and Reverb on K3 and K4. Other effect pages, routing, send levels, chorus behaviour and performance-effect controls require build-specific verification.</p>
+          <div class="note-panel"><b>VERIFY ON BUILD</b><p>Only document effect names, button combinations, parameter ranges and simultaneous-operation rules after confirming them on the target firmware. This avoids mixing features from other FM-1 firmware projects into SWAROOP.</p></div>
+        </div></article>
+
+        <article class="manual-chapter" id="editor"><div class="chapter-no">12</div><div>
+          <p class="chapter-kicker">PREPARATION VS PERFORMANCE</p><h2>WEB EDITOR</h2>
+          <p>The web editor is a programming environment. It is not a mirror of every hardware performance function.</p>
+          <table class="manual-table"><thead><tr><th>Capability</th><th>Web editor</th><th>FM-1 hardware</th></tr></thead><tbody>
+            <tr><td>Sequence programming</td><td>Yes</td><td>Yes</td></tr><tr><td>Kit A / Kit B sound editing</td><td>Yes</td><td>Yes</td></tr><tr><td>Modulation programming</td><td>Yes</td><td>Yes</td></tr><tr><td>Live A / B morph performance</td><td>No</td><td>Yes</td></tr><tr><td>Saving intermediate morph states</td><td>No</td><td>Yes</td></tr><tr><td>Pattern chaining / Song Mode</td><td>No</td><td>Yes</td></tr>
+          </tbody></table>
+          <p>Editor-specific instructions, supported browsers, connection requirements, import/export formats and firmware compatibility will be added when those workflows are verified.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="versions"><div class="chapter-no">13</div><div>
+          <p class="chapter-kicker">RELEASE CONTROL</p><h2>BUILD STATUS</h2>
+          <p>Manual instructions must always be read against the installed firmware version. Development branches and private test overlays may contain features that are not in the public release.</p>
+          <table class="manual-table"><thead><tr><th>Build / feature</th><th>Documentation status</th></tr></thead><tbody>
+            <tr><td>Build 136</td><td>Identified as the intended public baseline in project notes.</td></tr>
+            <tr><td>Break LFO development</td><td>Tested in a development overlay; not to be assumed part of Build 136.</td></tr>
+            <tr><td>Later public releases</td><td>Update this manual only after the corresponding release is confirmed.</td></tr>
+          </tbody></table>
+          <p>For firmware files and source history, use the <a class="under-link" href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">SWAROOP firmware repository ↗</a>.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="troubleshooting"><div class="chapter-no">14</div><div>
+          <p class="chapter-kicker">SUPPORT & RECOVERY</p><h2>TROUBLESHOOTING</h2>
+          <h3>Before reporting a problem</h3><ol class="procedure"><li>Record the exact firmware build installed on the FM-1.</li><li>Describe the page or operating mode active when the issue occurred.</li><li>List the exact button sequence, including SHIFT, MUTE and hold duration.</li><li>State whether the issue is repeatable and whether it occurs after a reboot.</li><li>Keep a known-good firmware backup before attempting recovery or flashing another build.</li></ol>
+          <div class="note-panel"><b>FIRMWARE SAFETY</b><p>Do not interrupt a firmware flash unless the recovery procedure for that specific bootloader and device has been confirmed. Recovery steps vary by bootloader and firmware.</p></div>
+        </div></article>
+
+        <article class="manual-chapter" id="credits"><div class="chapter-no">15</div><div>
+          <p class="chapter-kicker">PROJECT LINEAGE</p><h2>CREDITS</h2>
+          <p>SWAROOP builds on the original Bigorna project by Tornitor. The original work is acknowledged as the foundation; SWAROOP is an independent development with its own sound-design and live-performance direction.</p>
+          <p>Other instruments and firmware projects may be referenced as design inspiration where relevant. Such references do not imply affiliation or endorsement. Product names and trademarks belong to their respective owners.</p>
+          <a class="under-link" href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">VIEW FIRMWARE REPOSITORY ↗</a>
+        </div></article>
       </div>
     </section>
   </main>
-  <footer class="site-footer"><a class="brand-logo footer-brand" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><div class="footer-note"><p>SWAROOP / DIGITAL MANUAL</p><p>Documentation is evolving. Always verify operating details against the firmware version installed on your FM-1.</p></div><div class="footer-links"><a href="../">PORTAL HOME ↗</a><a href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">FIRMWARE ↗</a></div><div class="footer-bottom"><span>© <span id="year"></span> SWAROOP</span><span>DOCUMENTATION / REV 01</span><span>INDIA</span></div></footer>
+  <footer class="site-footer"><a class="brand-logo footer-brand" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><div class="footer-note"><p>SWAROOP / TECHNICAL USER MANUAL</p><p>Check the installed build before applying any instruction. This manual is updated as operating behaviour is verified.</p></div><div class="footer-links"><a href="../">PORTAL HOME ↗</a><a href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">FIRMWARE ↗</a></div><div class="footer-bottom"><span>© <span id="year"></span> SWAROOP</span><span>TECHNICAL DOCUMENTATION / REV 02</span><span>INDIA</span></div></footer>
 </body></html>
