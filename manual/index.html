@@ -47,7 +47,7 @@
           <p class="chapter-kicker">HOW TO USE THIS DOCUMENT</p><h2>READ FIRST</h2>
           <p>This is the text-based operating manual for the SWAROOP FM-1 firmware project. It is organised around physical controls, button combinations and operating procedures rather than screen illustrations.</p>
           <div class="note-panel"><b>DOCUMENTATION STATUS</b><p>Only behaviour established by the project specification or confirmed development notes is described as fact. A control assignment that still needs confirmation on the target hardware is labelled <strong>VERIFY ON BUILD</strong>. Do not assume that a development feature is present in every released firmware image.</p></div>
-          <h3>Terminology</h3><dl class="term-list"><dt>Short press</dt><dd>Press and release a control.</dd><dt>Long press / hold</dt><dd>Keep the control pressed for the stated duration. If no duration is given, the exact threshold must be checked on the installed build.</dd><dt>SHIFT + control</dt><dd>Hold SHIFT while pressing or holding the named control.</dd><dt>Active track</dt><dd>The track currently selected for editing or operation.</dd><dt>Session</dt><dd>The saved working set containing the session's patterns and associated data.</dd></dl>
+          <h3>Terminology</h3><dl class="term-list"><dt>Black Key 1, 2, 3…</dt><dd>A black button identified by its number. The manual will always use this name when giving instructions.</dd><dt>White Key 1, 2, 3…</dt><dd>A white button identified by its number. The manual will always use this name when giving instructions.</dd><dt>Short press</dt><dd>Press and release the key once.</dd><dt>Hold</dt><dd>Keep the key pressed for the stated time.</dd><dt>SHIFT + key</dt><dd>Hold SHIFT and press the named Black Key or White Key.</dd><dt>Active track</dt><dd>The track currently selected for editing or playing.</dd><dt>Session</dt><dd>The saved set containing the patterns and related settings.</dd></dl>
         </div></article>
 
         <article class="manual-chapter" id="specification"><div class="chapter-no">01</div><div>
@@ -62,13 +62,13 @@
         <article class="manual-chapter" id="controls"><div class="chapter-no">02</div><div>
           <p class="chapter-kicker">PHYSICAL INTERFACE</p><h2>CONTROLS & BUTTONS</h2>
           <p>This section records button behaviour that has been explicitly established in the current project notes. Other FM-1 controls and their exact behaviour will be added after checking the target firmware build.</p>
-          <h3>Confirmed button actions</h3>
+          <h3>How keys are named in this manual</h3><p>To keep instructions easy to follow, every physical button will be named by its colour and number: <strong>Black Key 1</strong>, <strong>Black Key 2</strong>, <strong>White Key 1</strong>, <strong>White Key 2</strong>, and so on. Instructions will use these names instead of terms such as “track button” wherever the exact key has been confirmed.</p><h3>Confirmed button actions</h3>
           <table class="manual-table"><thead><tr><th>Control / gesture</th><th>Action</th><th>Condition</th></tr></thead><tbody>
             <tr><td>EFX — short press</td><td>Selects Track 1 immediately.</td><td>Normal press.</td></tr>
             <tr><td>EFX — long press</td><td>Opens the HOME / TRACK MATRIX access.</td><td>Long-press gesture.</td></tr>
-            <tr><td>Track button — hold</td><td>Soloes the active track.</td><td>MUTE mode must be active; hold duration is 1 second.</td></tr>
-            <tr><td>SHIFT + track-button hold</td><td>Copy / paste behaviour.</td><td>Exact copy-versus-paste selection sequence is build-specific and must be verified.</td></tr>
-            <tr><td>Track-button hold — 800 ms gesture</td><td>Reserved gesture introduced for the relevant navigation action.</td><td>SHIFT OFF and MUTE mode inactive. Exact action must be confirmed on the target build before use.</td></tr>
+            <tr><td>Track-selection key — hold</td><td>Soloes the active track.</td><td>MUTE mode must be active; hold duration is 1 second. The exact White Key number will be named after control-map verification.</td></tr>
+            <tr><td>SHIFT + White Key — hold</td><td>Copy / paste behaviour.</td><td>Exact White Key number and copy-versus-paste selection sequence must be verified.</td></tr>
+            <tr><td>White Key — hold for 800 ms</td><td>Reserved gesture introduced for the relevant navigation action.</td><td>SHIFT OFF and MUTE mode inactive. Exact White Key number and action must be confirmed on the target build.</td></tr>
           </tbody></table>
           <div class="note-panel"><b>IMPORTANT — GESTURE CONTEXT</b><p>The same physical hold can have different meanings depending on SHIFT and MUTE state. Check the condition column before using a long press. Do not infer an action from the button name alone.</p></div>
           <h3>Controls requiring full verification</h3>
