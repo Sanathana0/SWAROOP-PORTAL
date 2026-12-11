@@ -47,7 +47,7 @@
           <p class="chapter-kicker">HOW TO USE THIS DOCUMENT</p><h2>READ FIRST</h2>
           <p>This is the text-based operating manual for the SWAROOP FM-1 firmware project. It is organised around physical controls, button combinations and operating procedures rather than screen illustrations.</p>
           <div class="note-panel"><b>DOCUMENTATION STATUS</b><p>This revision documents the intended public Build 137 feature set, including Live Morph and Break LFO. The inherited Bigorna key map is retained where applicable; SWAROOP-specific gestures are identified separately. Any physical gesture not yet confirmed from the release implementation is explicitly marked <strong>VERIFY ON BUILD 137</strong>.</p></div>
-          <h3>Terminology</h3><dl class="term-list"><dt><span class="key-name black">BLACK KEY 1</span></dt><dd>A black button identified by its number. The manual will always use this name when giving instructions.</dd><dt><span class="key-name white">WHITE KEY 1</span></dt><dd>A white button identified by its number. The manual will always use this name when giving instructions.</dd><dt>Short press</dt><dd>Press and release the key once.</dd><dt>Hold</dt><dd>Keep the key pressed for the stated time.</dd><dt>SHIFT button</dt><dd>The dedicated SHIFT button. Hold SHIFT while pressing another named control to invoke its alternate function. In this manual, “SHIFT + [key]” always means hold SHIFT first, then press and release the named key unless a hold duration is stated.</dd><dt>Active track</dt><dd>The track currently selected for editing or playing.</dd><dt>Session</dt><dd>The saved set containing the patterns and related settings.</dd></dl>
+          <h3>Terminology</h3><dl class="term-list"><dt><span class="key-name black">BLACK KEY 1</span></dt><dd>A black button identified by its number. The manual will always use this name when giving instructions.</dd><dt><span class="key-name white">WHITE KEY 1</span></dt><dd>A white button identified by its number. The manual will always use this name when giving instructions.</dd><dt>Short press</dt><dd>Press and release the key once.</dd><dt>Hold</dt><dd>Keep the key pressed for the stated time.</dd><dt>SHIFT button</dt><dd>The SHIFT key is the **BLACK KEY at the extreme right** of the black-key row. Hold this rightmost black key while pressing another named control to invoke its alternate function. In this manual, “SHIFT + [key]” means hold the rightmost black key first, then press and release the named key unless a hold duration is stated.</dd><dt>Active track</dt><dd>The track currently selected for editing or playing.</dd><dt>Session</dt><dd>The saved set containing the patterns and related settings.</dd></dl>
         </div></article>
 
         <article class="manual-chapter" id="specification"><div class="chapter-no">01</div><div>
@@ -84,7 +84,7 @@
             <tr><td>BLACK KEY 5</td><td>Arpeggiator on or off. Hold for 0.8 s to open its settings page.</td></tr>
             <tr><td>BLACK KEY 6</td><td>In PERFORMANCE mode, create new parameter locks across tracks. In the step view, this key has its own step-edit function.</td></tr>
             <tr><td>BLACK KEY 7</td><td>PERFORMANCE mode on or off. In the step view, use SHIFT + BLACK KEY 7.</td></tr>
-            <tr><td>SHIFT + ARP</td><td>Open the dedicated SWAROOP LIVE MORPH page (including while working in PERFORMANCE mode).</td></tr>
+            <tr><td>RIGHTMOST BLACK KEY (SHIFT) + ARP</td><td>Open the dedicated SWAROOP LIVE MORPH page (including while working in PERFORMANCE mode).</td></tr>
             <tr><td>SHIFT + BLACK KEY 8 — hold</td><td>SHUFFLER on while held.</td></tr>
             <tr><td>BLACK KEY 8 on TEMPO page</td><td>TAP tempo.</td></tr>
             <tr><td>BLACK KEY 9</td><td>STEP view on or off. SHIFT + BLACK KEY 9 empties the selected track's steps.</td></tr>
@@ -97,7 +97,7 @@
             <tr><td>REC</td><td>Record played notes into the selected track's steps.</td></tr>
             <tr><td>SHIFT + REC</td><td>Arm the looper. Hold to choose the track's loops with the white keys.</td></tr>
             <tr><td>ARP</td><td>Open the SCALE page. Press ARP again to leave it.</td></tr>
-            <tr><td>SHIFT + ARP</td><td>Open the SWAROOP LIVE MORPH page. Hold SHIFT and press ARP.</td></tr>
+            <tr><td>SHIFT + ARP</td><td>Open the SWAROOP LIVE MORPH page. Hold the rightmost black key (SHIFT) and press ARP.</td></tr>
             <tr><td>SHIFT + ARP</td><td>Choose a random scale and root.</td></tr>
             <tr><td>SEQ</td><td>Move through the effects pages and then the selected track's LFO 1, LFO 2 and LFO 3 pages.</td></tr>
             <tr><td>SHIFT + SEQ</td><td>Generate new LFO settings for the selected track.</td></tr>
@@ -216,7 +216,7 @@
           <p>Live Morph is the dedicated SWAROOP hardware page for moving between Kit A and Kit B while the sequence is running. This is a SWAROOP addition; it is not part of the inherited Bigorna button map. Open it with <strong>SHIFT + ARP</strong>, including when PERFORMANCE mode is active.</p>
           <h3>Live Morph controls</h3>
           <table class="manual-table"><thead><tr><th>Control field</th><th>What it does</th></tr></thead><tbody><tr><td>A DESTINATION</td><td>The Kit A sound state.</td></tr><tr><td>B DESTINATION</td><td>The Kit B sound state.</td></tr><tr><td>MORPH AMOUNT</td><td>Moves between A and B from 0% to 100%.</td></tr><tr><td>MORPH INDICATOR</td><td>Shows the current position between the two kit states.</td></tr></tbody></table>
-          <p><strong>Button access:</strong> Hold the dedicated <strong>SHIFT</strong> button and press <strong>ARP</strong> to open the Live Morph page. This shortcut works in normal operation and while PERFORMANCE mode is active. The SHIFT button must be held while ARP is pressed; this is not a simultaneous tap.</p>
+          <p><strong>Button access:</strong> Hold the <strong>BLACK KEY at the extreme right (SHIFT)</strong> and press <strong>ARP</strong> to open the Live Morph page. This shortcut works in normal operation and while PERFORMANCE mode is active. The SHIFT button must be held while ARP is pressed; this is not a simultaneous tap.</p>
           <h3>Conceptual control fields</h3>
           <table class="manual-table"><tbody><tr><th>A destination</th><td>Kit A endpoint</td></tr><tr><th>B destination</th><td>Kit B endpoint</td></tr><tr><th>Morph amount</th><td>Position between the A and B destinations, represented as 0–100%</td></tr><tr><th>Morph indicator</th><td>Visual indication of the current morph position</td></tr></tbody></table>
           <div class="note-panel"><b>HARDWARE ONLY</b><p>Live A/B morph performance, saving intermediate morph states and pattern chaining / Song Mode are hardware workflows. They must not be exposed as web-editor functions.</p></div>
