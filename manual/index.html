@@ -16,7 +16,7 @@
   <header class="site-header"><a class="brand-logo" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button><nav class="main-nav"><a href="../#system">THE SYSTEM</a><a href="../#features">FEATURES</a><a href="./">MANUAL</a></nav><a class="header-link" href="../">BACK TO PORTAL ↗</a></header>
   <main>
     <section class="manual-hero">
-      <div class="manual-hero-meta"><span>TECHNICAL REFERENCE / REV 03</span><span>FM-1 / SWAROOP</span></div>
+      <div class="manual-hero-meta"><span>TECHNICAL REFERENCE / REV 04</span><span>FM-1 / SWAROOP</span></div>
       <p class="eyebrow"><span>USER MANUAL</span> BUTTONS · WORKFLOWS · REFERENCE</p>
       <h1>OPERATE<br>THE<br><em>INSTRUMENT.</em></h1>
       <p class="manual-lead">A text-first operating reference for SWAROOP. Find a control, follow a button sequence, understand the workflow and check which firmware features are available in your build.</p>
@@ -47,7 +47,7 @@
           <p class="chapter-kicker">HOW TO USE THIS DOCUMENT</p><h2>READ FIRST</h2>
           <p>This is the text-based operating manual for the SWAROOP FM-1 firmware project. It is organised around physical controls, button combinations and operating procedures rather than screen illustrations.</p>
           <div class="note-panel"><b>DOCUMENTATION STATUS</b><p>This revision documents the intended public Build 137 feature set, including Live Morph and Break LFO. The inherited Bigorna key map is retained where applicable; SWAROOP-specific gestures are identified separately. Any physical gesture not yet confirmed from the release implementation is explicitly marked <strong>VERIFY ON BUILD 137</strong>.</p></div>
-          <h3>Terminology</h3><dl class="term-list"><dt><span class="key-name black">BLACK KEY 1</span></dt><dd>A black button identified by its number. The manual will always use this name when giving instructions.</dd><dt><span class="key-name white">WHITE KEY 1</span></dt><dd>A white button identified by its number. The manual will always use this name when giving instructions.</dd><dt>Short press</dt><dd>Press and release the key once.</dd><dt>Hold</dt><dd>Keep the key pressed for the stated time.</dd><dt>SHIFT + key</dt><dd>Hold SHIFT and press the named Black Key or White Key.</dd><dt>Active track</dt><dd>The track currently selected for editing or playing.</dd><dt>Session</dt><dd>The saved set containing the patterns and related settings.</dd></dl>
+          <h3>Terminology</h3><dl class="term-list"><dt><span class="key-name black">BLACK KEY 1</span></dt><dd>A black button identified by its number. The manual will always use this name when giving instructions.</dd><dt><span class="key-name white">WHITE KEY 1</span></dt><dd>A white button identified by its number. The manual will always use this name when giving instructions.</dd><dt>Short press</dt><dd>Press and release the key once.</dd><dt>Hold</dt><dd>Keep the key pressed for the stated time.</dd><dt>SHIFT button</dt><dd>The dedicated SHIFT button. Hold SHIFT while pressing another named control to invoke its alternate function. In this manual, “SHIFT + [key]” always means hold SHIFT first, then press and release the named key unless a hold duration is stated.</dd><dt>Active track</dt><dd>The track currently selected for editing or playing.</dd><dt>Session</dt><dd>The saved set containing the patterns and related settings.</dd></dl>
         </div></article>
 
         <article class="manual-chapter" id="specification"><div class="chapter-no">01</div><div>
@@ -83,7 +83,8 @@
             <tr><td>BLACK KEY 4</td><td>MIDI LEARN on or off.</td></tr>
             <tr><td>BLACK KEY 5</td><td>Arpeggiator on or off. Hold for 0.8 s to open its settings page.</td></tr>
             <tr><td>BLACK KEY 6</td><td>In PERFORMANCE mode, create new parameter locks across tracks. In the step view, this key has its own step-edit function.</td></tr>
-            <tr><td>BLACK KEY 7</td><td>PERFORMANCE on or off. In the step view use SHIFT + BLACK KEY 7.</td></tr>
+            <tr><td>BLACK KEY 7</td><td>PERFORMANCE mode on or off. In the step view, use SHIFT + BLACK KEY 7.</td></tr>
+            <tr><td>SHIFT + ARP</td><td>Open the dedicated SWAROOP LIVE MORPH page (including while working in PERFORMANCE mode).</td></tr>
             <tr><td>SHIFT + BLACK KEY 8 — hold</td><td>SHUFFLER on while held.</td></tr>
             <tr><td>BLACK KEY 8 on TEMPO page</td><td>TAP tempo.</td></tr>
             <tr><td>BLACK KEY 9</td><td>STEP view on or off. SHIFT + BLACK KEY 9 empties the selected track's steps.</td></tr>
@@ -96,6 +97,7 @@
             <tr><td>REC</td><td>Record played notes into the selected track's steps.</td></tr>
             <tr><td>SHIFT + REC</td><td>Arm the looper. Hold to choose the track's loops with the white keys.</td></tr>
             <tr><td>ARP</td><td>Open the SCALE page. Press ARP again to leave it.</td></tr>
+            <tr><td>SHIFT + ARP</td><td>Open the SWAROOP LIVE MORPH page. Hold SHIFT and press ARP.</td></tr>
             <tr><td>SHIFT + ARP</td><td>Choose a random scale and root.</td></tr>
             <tr><td>SEQ</td><td>Move through the effects pages and then the selected track's LFO 1, LFO 2 and LFO 3 pages.</td></tr>
             <tr><td>SHIFT + SEQ</td><td>Generate new LFO settings for the selected track.</td></tr>
@@ -124,7 +126,7 @@
             <tr><td>SESSIONS grid</td><td><strong>SHIFT + SAVE</strong></td><td>Hold SHIFT while pressing SAVE.</td></tr>
             <tr><td>GLOBAL SETUP</td><td>Hold <strong>SHIFT + SAVE</strong> for 0.8 s.</td><td>Long-press variant of the Sessions shortcut.</td></tr>
             <tr><td>HOME / TRACK MATRIX</td><td><strong>EFX — long press</strong></td><td>SWAROOP override. A short EFX press selects Track 1.</td></tr>
-            <tr><td>LIVE MORPH</td><td><strong>SWAROOP Build 137 dedicated Morph-page shortcut — VERIFY ON BUILD 137.</strong></td><td>The project specification confirms the page and its controls, but the current accessible firmware repository contains no source files from which to verify the physical key combination. Do not infer a shortcut.</td></tr>
+            <tr><td>LIVE MORPH</td><td><strong>Hold SHIFT + press ARP.</strong></td><td>SWAROOP Build 137 shortcut. This opens the dedicated Live Morph page; the shortcut also applies when PERFORMANCE mode is active.</td></tr>
           </tbody></table>
           <div class="note-panel"><b>PAGE NAVIGATION RULE</b><p>Use the named page-entry key first, then the page-group navigation control. Do not treat KNOB 1–4 as page selectors: they edit the four visible parameter rows. The exact back/exit behaviour and any SWAROOP-specific remapping must be checked on the public Build 137 image.</p></div>
           <h3>SWAROOP changes to the inherited controls</h3>
@@ -211,10 +213,10 @@
 
         <article class="manual-chapter" id="morph"><div class="chapter-no">08</div><div>
           <p class="chapter-kicker">HARDWARE PERFORMANCE</p><h2>LIVE MORPH</h2>
-          <p>Live Morph is the dedicated SWAROOP hardware page for moving between Kit A and Kit B while the sequence is running. This is a SWAROOP addition; it is not part of the inherited Bigorna button map.</p>
+          <p>Live Morph is the dedicated SWAROOP hardware page for moving between Kit A and Kit B while the sequence is running. This is a SWAROOP addition; it is not part of the inherited Bigorna button map. Open it with <strong>SHIFT + ARP</strong>, including when PERFORMANCE mode is active.</p>
           <h3>Live Morph controls</h3>
           <table class="manual-table"><thead><tr><th>Control field</th><th>What it does</th></tr></thead><tbody><tr><td>A DESTINATION</td><td>The Kit A sound state.</td></tr><tr><td>B DESTINATION</td><td>The Kit B sound state.</td></tr><tr><td>MORPH AMOUNT</td><td>Moves between A and B from 0% to 100%.</td></tr><tr><td>MORPH INDICATOR</td><td>Shows the current position between the two kit states.</td></tr></tbody></table>
-          <p><strong>Button access:</strong> The dedicated MORPH page and its control layout are part of the public Build 137 feature set. The exact physical key combination for opening the page, and the button/knob actions for saving or recalling a morph state, must be verified against the Build 137 hardware image. The accessible SWAROOP firmware repository currently has no source files, so these gestures cannot be confirmed from code.</p>
+          <p><strong>Button access:</strong> Hold the dedicated <strong>SHIFT</strong> button and press <strong>ARP</strong> to open the Live Morph page. This shortcut works in normal operation and while PERFORMANCE mode is active. The SHIFT button must be held while ARP is pressed; this is not a simultaneous tap.</p>
           <h3>Conceptual control fields</h3>
           <table class="manual-table"><tbody><tr><th>A destination</th><td>Kit A endpoint</td></tr><tr><th>B destination</th><td>Kit B endpoint</td></tr><tr><th>Morph amount</th><td>Position between the A and B destinations, represented as 0–100%</td></tr><tr><th>Morph indicator</th><td>Visual indication of the current morph position</td></tr></tbody></table>
           <div class="note-panel"><b>HARDWARE ONLY</b><p>Live A/B morph performance, saving intermediate morph states and pattern chaining / Song Mode are hardware workflows. They must not be exposed as web-editor functions.</p></div>
@@ -300,5 +302,5 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer"><a class="brand-logo footer-brand" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><div class="footer-note"><p>SWAROOP / TECHNICAL USER MANUAL</p><p>Check the installed build before applying any instruction. This manual is updated as operating behaviour is verified.</p></div><div class="footer-links"><a href="../">PORTAL HOME ↗</a><a href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">FIRMWARE ↗</a></div><div class="footer-bottom"><span>© <span id="year"></span> SWAROOP</span><span>TECHNICAL DOCUMENTATION / REV 03</span><span>INDIA</span></div></footer>
+  <footer class="site-footer"><a class="brand-logo footer-brand" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><div class="footer-note"><p>SWAROOP / TECHNICAL USER MANUAL</p><p>Check the installed build before applying any instruction. This manual is updated as operating behaviour is verified.</p></div><div class="footer-links"><a href="../">PORTAL HOME ↗</a><a href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">FIRMWARE ↗</a></div><div class="footer-bottom"><span>© <span id="year"></span> SWAROOP</span><span>TECHNICAL DOCUMENTATION / REV 04</span><span>INDIA</span></div></footer>
 </body></html>
