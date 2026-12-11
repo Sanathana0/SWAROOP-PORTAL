@@ -37,6 +37,12 @@
         <a href="#lfo">09 / LFO SYSTEM</a>
         <a href="#break-lfo">10 / BREAK LFO</a>
         <a href="#effects">11 / EFFECTS</a>
+        <a href="#scales-chords">12 / SCALES, CHORD & ARP</a>
+        <a href="#performance-tools">13 / PERFORMANCE TOOLS</a>
+        <a href="#step-programming">14 / STEP PROGRAMMING</a>
+        <a href="#patterns-sessions">15 / PATTERNS & SESSIONS</a>
+        <a href="#midi-audio">16 / MIDI & USB AUDIO</a>
+        <a href="#system-tools">17 / SYSTEM TOOLS</a>
         <a href="#versions">12 / BUILD STATUS</a>
         <a href="#troubleshooting">13 / TROUBLESHOOTING</a>
         <a href="#credits">14 / CREDITS</a>
@@ -47,6 +53,7 @@
           <p>This is the text-based operating manual for the SWAROOP FM-1 firmware project. It is organised around physical controls, button combinations and operating procedures rather than screen illustrations.</p>
           <div class="note-panel"><b>DOCUMENTATION STATUS</b><p>This revision documents the intended public Build 137 feature set, including Live Morph and Break LFO. The inherited Bigorna key map is retained where applicable; SWAROOP-specific gestures are identified separately. Any physical gesture not yet confirmed from the release implementation is explicitly marked <strong>VERIFY ON BUILD 137</strong>.</p></div>
           <h3>Terminology</h3><dl class="term-list"><dt><span class="key-name black">BLACK KEY 1</span></dt><dd>A black button identified by its number. The manual will always use this name when giving instructions.</dd><dt><span class="key-name white">WHITE KEY 1</span></dt><dd>A white button identified by its number. The manual will always use this name when giving instructions.</dd><dt>Short press</dt><dd>Press and release the key once.</dd><dt>Hold</dt><dd>Keep the key pressed for the stated time.</dd><dt>SHIFT key</dt><dd><strong>SHIFT is the BLACK KEY at the extreme right of the black-key row</strong> — the last black key on the right. It is not a separate button. To use a SHIFT combination, keep this rightmost black key held down, then press the other named key. For example, RIGHTMOST BLACK KEY (SHIFT) + ARP opens the LIVE MORPH page.</dd><dt>Active track</dt><dd>The track currently selected for editing or playing.</dd><dt>Session</dt><dd>The saved set containing the patterns and related settings.</dd></dl>
+        <div class="note-panel"><b>UNOFFICIAL FIRMWARE</b><p>SWAROOP is not made, endorsed or supported by M-VAVE or Elektron. Installing third-party firmware replaces the device firmware and may affect any warranty. An interrupted update can leave a unit unable to start. Use only release files and recovery procedures published for SWAROOP, and retain a known-good backup.</p></div>
         </div></article>
 
         <article class="manual-chapter" id="specification"><div class="chapter-no">01</div><div>
@@ -96,8 +103,8 @@
             <tr><td>REC</td><td>Record played notes into the selected track's steps.</td></tr>
             <tr><td>SHIFT + REC</td><td>Arm the looper. Hold to choose the track's loops with the white keys.</td></tr>
             <tr><td>ARP</td><td>Open the SCALE page. Press ARP again to leave it.</td></tr>
-            <tr><td>RIGHTMOST BLACK KEY (SHIFT) + ARP</td><td>Open the SWAROOP LIVE MORPH page. Hold the rightmost black key (SHIFT) and press ARP.</td></tr>
-            <tr><td>SHIFT + ARP</td><td>Choose a random scale and root.</td></tr>
+            
+            <tr><td>SHIFT + ARP</td><td>SWAROOP override: open the dedicated Live Morph page. The inherited Bigorna random-scale shortcut is not used for this combination in SWAROOP.</td></tr>
             <tr><td>SEQ</td><td>Move through the effects pages and then the selected track's LFO 1, LFO 2 and LFO 3 pages.</td></tr>
             <tr><td>SHIFT + SEQ</td><td>Generate new LFO settings for the selected track.</td></tr>
             <tr><td>SAVE</td><td>Open the PATTERNS grid. Press SAVE again to leave.</td></tr>
@@ -267,7 +274,62 @@
           <div class="note-panel"><b>VERIFY ON BUILD</b><p>Only document effect names, button combinations, parameter ranges and simultaneous-operation rules after confirming them on the target firmware. This avoids mixing features from other FM-1 firmware projects into SWAROOP.</p></div>
         </div></article>
 
-        <article class="manual-chapter" id="versions"><div class="chapter-no">12</div><div>
+
+        <article class="manual-chapter" id="scales-chords"><div class="chapter-no">12</div><div>
+          <p class="chapter-kicker">PITCH & NOTE PERFORMANCE</p><h2>SCALES, CHORDS & ARPEGGIATOR</h2>
+          <div class="note-panel"><b>INHERITED WORKFLOW</b><p>The following describes Bigorna behaviours that form part of the inherited control and synthesis design. Confirm each item against the installed SWAROOP build before relying on it in a performance; SWAROOP-specific overrides take precedence.</p></div>
+          <h3>Keys and scales</h3><p>The white keys play the selected track in the session scale: the first key is the root and each following key plays the next scale degree. The root keys are indicated on the FM-1. The ARP button opens the SCALE page; SELECT chooses the root and ALGORITHM chooses the scale. ARP again or a track button exits the page.</p>
+          <p>The inherited Bigorna scale set includes Chromatic, Major, Natural Minor, Harmonic Minor, Dorian, Phrygian, Minor Pentatonic, Major Pentatonic, Whole Tone, Japanese In, Melodic Minor, Enigmatic, Lydian, Mixolydian, Locrian, Blues, Hungarian Minor, Double Harmonic, Phrygian Dominant, Japanese Hirajoshi, Japanese Iwato, Pelog, Octatonic and Prometheus. Verify the list and names on SWAROOP Build 137.</p>
+          <p>Changing the scale or root can remap sequenced notes and loop notes by scale degree. Drum-track tuning is treated separately in the inherited design. Verify note-remapping behaviour before editing an existing session.</p>
+          <h3>CHORD mode</h3><p>BLACK KEY 1 toggles CHORD mode for the selected track. SHIFT + BLACK KEY 1 advances the chord form. Bigorna's documented forms are TRIAD, INV 1, INV 2, SUS2, SUS4, OPEN and FOURTHS. Chords can be played from the white keys and captured by step recording or the looper. Drum tracks do not play chords in the inherited implementation.</p>
+          <h3>Arpeggiator</h3><p>BLACK KEY 5 toggles the selected track's arpeggiator. Hold BLACK KEY 5 for 0.8 seconds to open its settings page. The inherited modes are UP, DOWN, UP DOWN, DOWN UP, ORDER, RANDOM, CONVERGE, DIVERGE, PINKY and THUMB. Other settings include RATE, RANGE, GATE, LATCH, DENSITY, OCT RND and BASS. Verify available values and modes on SWAROOP Build 137. REC can record played notes; the inherited implementation can record the arpeggiated output.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="performance-tools"><div class="chapter-no">13</div><div>
+          <p class="chapter-kicker">LIVE RHYTHM & DYNAMICS</p><h2>PERFORMANCE TOOLS</h2>
+          <h3>MUTE mode</h3><p>BLACK KEY 2 toggles MUTE mode. In that mode, TRACK 1–6 buttons mute or unmute tracks rather than changing the selected track. The inherited Bigorna implementation also supports track solo while MUTE mode is active; confirm the exact hold gesture and mute-quantise behaviour on SWAROOP Build 137.</p>
+          <h3>BREAK</h3><p>Hold BLACK KEY 3 to apply a temporary break to the selected track; hold SHIFT (the extreme-right black key) with BLACK KEY 3 to apply it across tracks. The inherited break vocabulary includes REPEAT, HALF TIME, DOUBLE, REVERSE, CHOP and ROLL. The break is a live performance action, not ordinary step editing. SWAROOP's BREAK LFO is documented separately.</p>
+          <h3>SHUFFLER</h3><p>In the inherited Bigorna implementation, hold SHIFT + BLACK KEY 8 to activate SHUFFLER while the sequencer runs. It temporarily redistributes step events between tracks and subtracks while each lane retains its own sound and pitch; letting go restores each lane's own events. Verify timing, destination lanes and exact SWAROOP behaviour before performance use.</p>
+          <h3>PERFORMANCE mode</h3><p>BLACK KEY 7 toggles PERFORMANCE mode. Bigorna uses this mode for temporary performance changes and parameter-lock generation; BLACK KEY 6 can generate new locks across tracks and subtracks with steps. The exact set of captured controls, restore behaviour and SWAROOP overrides must be verified on the installed build. Live Morph remains a separate SWAROOP page opened with SHIFT + ARP.</p>
+          <h3>Sidechain</h3><p>Bigorna's COMP page includes SC SOURCE and SC LEVEL per selected track. A chosen source hit ducks the selected track, with the compressor release determining how quickly it returns; the track's effect sends duck with it. A drum track with subtracks can expose individual subtracks as sidechain sources. Treat this as inherited behaviour until confirmed in SWAROOP's COMP page.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="step-programming"><div class="chapter-no">14</div><div>
+          <p class="chapter-kicker">SEQUENCER DETAIL</p><h2>STEP PROGRAMMING & RECORDING</h2>
+          <h3>Track length, clock, direction, probability and swing</h3><p>The inherited sequencer gives each track its own 16-step lane, length from 1–16, clock division/multiplication, playback direction, probability and swing. These independent track lengths and clocks create polymetric relationships while the pattern retains its 16-step structure. Confirm the available clock divisions and parameter ranges on SWAROOP Build 137.</p>
+          <h3>Step view and parameter locks</h3><p>BLACK KEY 9 enters STEP view. The 16 white keys represent the selected track's steps. Press an empty step to enter the last-played note; press a populated step to remove it. Hold a step and turn a parameter control to create a parameter lock. The inherited design supports sound-parameter locks as well as track level and pan, with up to eight locks per step. Verify exact controls and lock capacity on SWAROOP.</p>
+          <p>In the inherited step view, BLACK KEY 1 generates a phrase; SHIFT + BLACK KEY 1 generates new locks on the steps. BLACK KEY 2 opens the TRACK page; BLACK KEY 3 selects TRIG editing; BLACK KEY 4 selects MOD editing. BLACK KEY 6, 7 and 8 select reverse, ping-pong and random directions. These assignments are subject to SWAROOP's release implementation.</p>
+          <h3>Euclidean steps</h3><p>Bigorna uses BLACK KEY 5 in STEP view to toggle EUCLID mode. SHIFT + PRESETS adds or removes a step and distributes the active trigs evenly over the track length. Existing step data stays attached to its step event. This is an inherited feature; verify its presence and control mapping in SWAROOP before documenting it as confirmed.</p>
+          <h3>TRIG and MOD step pages</h3><p>The inherited TRIG page includes note, velocity, length, trig condition and ratchet. Conditions include PRE / !PRE, NEI / !NEI, 1ST / !1ST, probability and A:B cycle conditions. The MOD page includes note mutation and MIDI FX such as ECHO, ECHO UP, ECHO DN, STUTTER, FLAM, LATE, GRACE, FIFTH, TRIAD, OCT UP, OCT DN and DROP. Verify which of these are retained in SWAROOP.</p>
+          <h3>Recording</h3><p>REC arms note recording into the selected track's steps; in the inherited workflow, the first note starts the sequencer when it is stopped. SHIFT + PLAY toggles the metronome. Verify count-in and recording quantisation on the target build.</p>
+          <h3>Looper</h3><p>SHIFT + REC arms a loop; REC ends recording. Bigorna's looper rounds loop length to whole bars and supports multiple loops per track. Holding SHIFT + REC displays loop slots; the white keys select loop mute states, and a long hold clears a loop. Verify loop count, maximum length, clear gestures and session storage behaviour in SWAROOP before relying on these details.</p>
+          <h3>Tempo and tap tempo</h3><p>Hold PLAY to open TEMPO. Bigorna's TEMPO page uses PRESETS for tempo and BLACK KEY 8 for tap tempo. When following external MIDI clock, tap tempo is unavailable. Confirm the tempo range, tap averaging and external-clock behaviour on SWAROOP Build 137.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="patterns-sessions"><div class="chapter-no">15</div><div>
+          <p class="chapter-kicker">STATE & STORAGE</p><h2>PATTERNS, SESSIONS & BACKUP</h2>
+          <h3>Patterns</h3><p>SWAROOP retains the original Bigorna 16-step pattern architecture and exactly 16 saved patterns per session. The inherited model stores track steps and pattern state per pattern. Bigorna's pattern state also includes machine, octave, level, pan, mute, sound parameters, loops, tempo, sidechain, chord and arpeggiator settings. Confirm the exact SWAROOP save/recall scope before assuming every listed parameter is stored per pattern.</p>
+          <p>In Bigorna, SAVE opens the PATTERNS grid; white keys select patterns and a long hold saves into a slot. SHIFT + a pattern key copies or pastes; a separate gesture empties a pattern. Pattern changes can be scheduled to start at the end of a track or immediately. These gestures and timing options require Build 137 verification before being treated as SWAROOP instructions.</p>
+          <h3>Sessions</h3><p>Bigorna stores 16 sessions in flash. SHIFT + SAVE opens the SESSIONS grid; session pages provide load, save, copy, delete and session-level settings. A session can include its patterns, loops, sounds, effects, tempo, scale and root. SWAROOP's session count and exact persistence behaviour must be confirmed against Build 137; do not confuse the 16 saved patterns per session with the number of sessions.</p>
+          <h3>Backup</h3><p>Bigorna provides a browser-based USB MIDI backup page for sessions and GLOBAL SETUP. SWAROOP's portal does not currently provide a browser installer or browser editor. Do not assume Bigorna's backup page or protocol is available for SWAROOP; use only a backup procedure explicitly provided for the SWAROOP firmware build.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="midi-audio"><div class="chapter-no">16</div><div>
+          <p class="chapter-kicker">CONNECTIVITY</p><h2>MIDI & USB AUDIO</h2>
+          <h3>MIDI</h3><p>Bigorna supports MIDI over USB and the FM-1 TRS Type A MIDI input. Its MIDI setup includes clock in/out, transport, program-change in/out, per-track input/output channels, note and CC receive/send, and selectable USB/TRS input ports. It can follow an external clock and send clock to other equipment. These are inherited capabilities, not yet individually confirmed here for SWAROOP.</p>
+          <h3>MIDI Learn</h3><p>BLACK KEY 4 toggles MIDI LEARN in the inherited layout. Bigorna learns incoming CCs for sound and effect parameters from its EDIT and effects pages. Confirm learned-CC capacity, storage and exact save/forget gestures in SWAROOP before using this as a definitive instruction.</p>
+          <h3>USB audio</h3><p>Bigorna exposes USB audio as a class-compliant audio input, with a stereo master mode and a six-channel track mode. Track mode is pre-pan and pre-send in Bigorna, with effect-state metadata sent separately. SWAROOP's USB audio modes, channel count, sample format and signal tap points have not been confirmed in this manual; do not assume they are identical.</p>
+        </div></article>
+
+        <article class="manual-chapter" id="system-tools"><div class="chapter-no">17</div><div>
+          <p class="chapter-kicker">DEVICE SETTINGS & RECOVERY</p><h2>GLOBAL SETUP, DISPLAY & RECOVERY</h2>
+          <h3>GLOBAL SETUP</h3><p>Bigorna opens GLOBAL SETUP with SHIFT + SAVE held. Its sections include MIDI, AUDIO, SETTINGS and START. Navigation uses PRESETS and SAVE, with SHIFT + SAVE to go back. The inherited START setting chooses between a new session and the last session. Confirm SWAROOP's menu layout and available settings before following this path.</p>
+          <h3>Screen reader and display</h3><p>Bigorna includes an on-device screen reader, toggled by SHIFT + BLACK KEY 6, with speech-rate settings in GLOBAL SETUP. It also documents a high-contrast screen with track colours, pattern status, octave, transposition and battery state. SWAROOP's screen-reader availability and display indicators are not yet confirmed in this manual.</p>
+          <h3>Recovery</h3><p>Bigorna documents a rescue screen and a chip-level update mode. Those procedures are bootloader- and firmware-specific and must not be copied to SWAROOP without confirming the installed bootloader, recovery utility and exact button sequence. Use the SWAROOP-specific recovery instructions for the device and build in use.</p>
+          <div class="note-panel"><b>IMPORTANT</b><p>Bigorna's browser installer, backup page and recovery path are not automatically SWAROOP tools. SWAROOP is an independent firmware project; use its own release files and verified recovery instructions.</p></div>
+        </div></article>
+
+        <article class="manual-chapter" id="versions"><div class="chapter-no">18</div><div>
           <p class="chapter-kicker">RELEASE CONTROL</p><h2>BUILD STATUS</h2>
           <p>Manual instructions must always be read against the installed firmware version. Development branches and private test overlays may contain features that are not in the public release.</p>
           <table class="manual-table"><thead><tr><th>Build / feature</th><th>Documentation status</th></tr></thead><tbody>
@@ -277,13 +339,13 @@
           <p>For firmware files and source history, use the <a class="under-link" href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">SWAROOP firmware repository ↗</a>.</p>
         </div></article>
 
-        <article class="manual-chapter" id="troubleshooting"><div class="chapter-no">13</div><div>
+        <article class="manual-chapter" id="troubleshooting"><div class="chapter-no">19</div><div>
           <p class="chapter-kicker">SUPPORT & RECOVERY</p><h2>TROUBLESHOOTING</h2>
           <h3>Before reporting a problem</h3><ol class="procedure"><li>Record the exact firmware build installed on the FM-1.</li><li>Describe the page or operating mode active when the issue occurred.</li><li>List the exact button sequence, including SHIFT, MUTE and hold duration.</li><li>State whether the issue is repeatable and whether it occurs after a reboot.</li><li>Keep a known-good firmware backup before attempting recovery or flashing another build.</li></ol>
           <div class="note-panel"><b>FIRMWARE SAFETY</b><p>Do not interrupt a firmware flash unless the recovery procedure for that specific bootloader and device has been confirmed. Recovery steps vary by bootloader and firmware.</p></div>
         </div></article>
 
-        <article class="manual-chapter" id="credits"><div class="chapter-no">14</div><div>
+        <article class="manual-chapter" id="credits"><div class="chapter-no">20</div><div>
           <p class="chapter-kicker">DEVELOPMENT & ACKNOWLEDGEMENTS</p><h2>CREDITS & FIRMWARE LINEAGE</h2>
           <p>SWAROOP is an independent development fork of Bigorna by Nuno Zimas (Tonitor). It retains and builds upon the original firmware lineage while adding its own sound-design, modulation and live-performance developments.</p>
           <h3>Original firmware lineage & contributions</h3>
