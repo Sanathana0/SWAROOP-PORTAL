@@ -16,7 +16,7 @@
   <header class="site-header"><a class="brand-logo" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button><nav class="main-nav"><a href="../#system">THE SYSTEM</a><a href="../#features">FEATURES</a><a href="./">MANUAL</a></nav><a class="header-link" href="../">BACK TO PORTAL ↗</a></header>
   <main>
     <section class="manual-hero">
-      <div class="manual-hero-meta"><span>TECHNICAL REFERENCE / REV 02</span><span>FM-1 / SWAROOP</span></div>
+      <div class="manual-hero-meta"><span>TECHNICAL REFERENCE / REV 03</span><span>FM-1 / SWAROOP</span></div>
       <p class="eyebrow"><span>USER MANUAL</span> BUTTONS · WORKFLOWS · REFERENCE</p>
       <h1>OPERATE<br>THE<br><em>INSTRUMENT.</em></h1>
       <p class="manual-lead">A text-first operating reference for SWAROOP. Find a control, follow a button sequence, understand the workflow and check which firmware features are available in your build.</p>
@@ -46,7 +46,7 @@
         <article class="manual-chapter" id="read-first"><div class="chapter-no">00</div><div>
           <p class="chapter-kicker">HOW TO USE THIS DOCUMENT</p><h2>READ FIRST</h2>
           <p>This is the text-based operating manual for the SWAROOP FM-1 firmware project. It is organised around physical controls, button combinations and operating procedures rather than screen illustrations.</p>
-          <div class="note-panel"><b>DOCUMENTATION STATUS</b><p>Only behaviour established by the project specification or confirmed development notes is described as fact. A control assignment that still needs confirmation on the target hardware is labelled <strong>VERIFY ON BUILD</strong>. Do not assume that a development feature is present in every released firmware image.</p></div>
+          <div class="note-panel"><b>DOCUMENTATION STATUS</b><p>This revision documents the intended public Build 137 feature set, including Live Morph and Break LFO. The inherited Bigorna key map is retained where applicable; SWAROOP-specific gestures are identified separately. Any physical gesture not yet confirmed from the release implementation is explicitly marked <strong>VERIFY ON BUILD 137</strong>.</p></div>
           <h3>Terminology</h3><dl class="term-list"><dt><span class="key-name black">BLACK KEY 1</span></dt><dd>A black button identified by its number. The manual will always use this name when giving instructions.</dd><dt><span class="key-name white">WHITE KEY 1</span></dt><dd>A white button identified by its number. The manual will always use this name when giving instructions.</dd><dt>Short press</dt><dd>Press and release the key once.</dd><dt>Hold</dt><dd>Keep the key pressed for the stated time.</dd><dt>SHIFT + key</dt><dd>Hold SHIFT and press the named Black Key or White Key.</dd><dt>Active track</dt><dd>The track currently selected for editing or playing.</dd><dt>Session</dt><dd>The saved set containing the patterns and related settings.</dd></dl>
         </div></article>
 
@@ -61,11 +61,11 @@
 
         <article class="manual-chapter" id="controls"><div class="chapter-no">02</div><div>
           <p class="chapter-kicker">PHYSICAL INTERFACE</p><h2>CONTROLS & BUTTONS</h2>
-          <p>This section records button behaviour that has been explicitly established in the current project notes. Other FM-1 controls and their exact behaviour will be added after checking the target firmware build.</p>
+          <p>This section combines the inherited Bigorna FM-1 controls with confirmed SWAROOP changes for the public Build 137 manual. Where SWAROOP may have changed an inherited shortcut, the entry is labelled for Build 137 verification.</p>
           <h3>How keys are named</h3>
           <p><span class="key-name black">BLACK KEY 1</span> means the first black key in the row. <span class="key-name white">WHITE KEY 1</span> means the first white key in the row. The FM-1 also has six top track buttons. These are called <strong>TRACK 1</strong> to <strong>TRACK 6</strong> so they are not confused with the white keys.</p>
           <h3>Main button reference</h3>
-          <p>The following functions are adapted from the Bigorna manual. They describe the inherited FM-1 control layout. SWAROOP-specific changes are listed separately below.</p>
+          <p>The following functions are adapted from the Bigorna manual and describe the inherited FM-1 control layout. Apply the SWAROOP-specific overrides below when they differ.</p>
           <table class="manual-table"><thead><tr><th>Button</th><th>What it does</th></tr></thead><tbody>
             <tr><td>TRACK 1–6</td><td>Select that track. The selected track is lit; a track that is sounding may glow dimly. In MUTE mode, these buttons mute or solo tracks.</td></tr>
             <tr><td>TRACK button + WHITE KEY 1–4</td><td>On a DRUM track, choose subtrack ST-A to ST-D.</td></tr>
@@ -107,13 +107,33 @@
             <tr><td>SHIFT + BLACK KEY 6</td><td>Screen reader on or off.</td></tr>
             <tr><td>MASTER</td><td>Set the overall output level.</td></tr>
           </tbody></table>
+          <h3>Page and subpage access — key-combination reference</h3>
+          <p>These are the direct access gestures and navigation paths documented by the inherited Bigorna control scheme. SWAROOP-specific additions and overrides are listed in the right-hand column. A “page” is a screen group; a “subpage” is a page within that group.</p>
+          <table class="manual-table"><thead><tr><th>Page / destination</th><th>Key press or navigation sequence</th><th>Notes</th></tr></thead><tbody>
+            <tr><td>SOUND EDIT</td><td><span class="key-name black">BLACK KEY 10</span></td><td>Opens the selected track's sound-edit pages.</td></tr>
+            <tr><td>SYN pages 1–4</td><td>Open SOUND EDIT; use <strong>OCT− / OCT+</strong> to move between page groups.</td><td>Available SYN page count depends on the selected engine: 4-OP and DRUM have SYN 1–4; WAVY has SYN 1–3; HIVE has SYN 1.</td></tr>
+            <tr><td>Parameter rows A–D</td><td><strong>KNOB 1–4</strong></td><td>Controls the four visible parameter rows on the current page.</td></tr>
+            <tr><td>Parameter rows E–H</td><td><strong>PRESETS</strong> control / row-bank selection.</td><td>Inherited Bigorna page layout; verify exact SWAROOP encoder direction and focus behaviour.</td></tr>
+            <tr><td>FLTR 1 / FLTR 2 / AMP / FX / MANGLE / WRECK</td><td>Open SOUND EDIT with <span class="key-name black">BLACK KEY 10</span>; move through page groups with <strong>OCT− / OCT+</strong>.</td><td>Common sound pages follow the engine SYN pages in the inherited page order.</td></tr>
+            <tr><td>EFFECTS and LFO 1–3</td><td><strong>SEQ</strong> repeatedly.</td><td>SEQ cycles through the effects pages and then LFO 1, LFO 2 and LFO 3.</td></tr>
+            <tr><td>BREAK LFO</td><td><strong>SEQ</strong> to the LFO section, then continue to the SWAROOP Break LFO subpage.</td><td>Build 137 addition. Its exact position in the page cycle must match the release image.</td></tr>
+            <tr><td>ARPEGGIATOR SETTINGS</td><td>Hold <span class="key-name black">BLACK KEY 5</span> for 0.8 s.</td><td>Short press toggles the arpeggiator.</td></tr>
+            <tr><td>SCALE</td><td><strong>ARP</strong></td><td>Press ARP again to leave the Scale page. SELECT chooses root; ALGORITHM chooses scale.</td></tr>
+            <tr><td>TEMPO</td><td>Hold <strong>PLAY</strong> for 0.8 s.</td><td>On the Tempo page, BLACK KEY 8 taps tempo.</td></tr>
+            <tr><td>PATTERNS grid</td><td><strong>SAVE</strong></td><td>White keys 1–16 select a pattern. Hold a white key to save the current pattern.</td></tr>
+            <tr><td>SESSIONS grid</td><td><strong>SHIFT + SAVE</strong></td><td>Hold SHIFT while pressing SAVE.</td></tr>
+            <tr><td>GLOBAL SETUP</td><td>Hold <strong>SHIFT + SAVE</strong> for 0.8 s.</td><td>Long-press variant of the Sessions shortcut.</td></tr>
+            <tr><td>HOME / TRACK MATRIX</td><td><strong>EFX — long press</strong></td><td>SWAROOP override. A short EFX press selects Track 1.</td></tr>
+            <tr><td>LIVE MORPH</td><td><strong>SWAROOP Build 137 dedicated Morph-page shortcut — VERIFY ON BUILD 137.</strong></td><td>The project specification confirms the page and its controls, but the current accessible firmware repository contains no source files from which to verify the physical key combination. Do not infer a shortcut.</td></tr>
+          </tbody></table>
+          <div class="note-panel"><b>PAGE NAVIGATION RULE</b><p>Use the named page-entry key first, then the page-group navigation control. Do not treat KNOB 1–4 as page selectors: they edit the four visible parameter rows. The exact back/exit behaviour and any SWAROOP-specific remapping must be checked on the public Build 137 image.</p></div>
           <h3>SWAROOP changes to the inherited controls</h3>
           <table class="manual-table"><thead><tr><th>Control</th><th>SWAROOP function</th></tr></thead><tbody>
             <tr><td>EFX — short press</td><td>Select TRACK 1 immediately.</td></tr>
             <tr><td>EFX — long press</td><td>Open HOME / TRACK MATRIX.</td></tr>
             <tr><td>TRACK button — hold 1 s</td><td>Solo the selected track while MUTE mode is active.</td></tr>
             <tr><td>SHIFT + TRACK button — hold</td><td>Track copy / paste. The exact hold timing and release sequence should follow the installed SWAROOP build.</td></tr>
-            <tr><td>New 800 ms gesture</td><td>Only available with SHIFT off and MUTE mode inactive. Its exact key and action must be confirmed against the SWAROOP build before publication.</td></tr>
+            <tr><td>New 800 ms gesture</td><td>Only available with SHIFT off and MUTE mode inactive. Its exact key and action are not documented in the accessible source. Confirm on the public Build 137 hardware before using it.</td></tr>
           </tbody></table>
           <h3>SWAROOP knob assignments</h3>
           <table class="manual-table"><thead><tr><th>Knob</th><th>SWAROOP function</th></tr></thead><tbody>
@@ -128,7 +148,7 @@
         <article class="manual-chapter" id="navigation"><div class="chapter-no">03</div><div>
           <p class="chapter-kicker">MOVING THROUGH THE INSTRUMENT</p><h2>NAVIGATION</h2>
           <h3>HOME / TRACK MATRIX</h3><ol class="procedure"><li>Use the documented long-press gesture on EFX to access HOME / TRACK MATRIX.</li><li>Use the track-selection controls to choose the track to work on.</li><li>Use the relevant page controls to enter the required sound, modulation or performance page.</li></ol>
-          <div class="note-panel"><b>VERIFY ON BUILD</b><p>The exact page-to-page navigation sequence, encoder confirmation behaviour, back/exit gesture and menu focus rules are not fully specified here. They will be documented after hardware verification.</p></div>
+          <div class="note-panel"><b>VERIFY ON BUILD</b><p>The main page-entry combinations are listed in the Page and subpage access table. Exact back/exit behaviour, encoder confirmation and menu focus rules remain hardware-verification items.</p></div>
         </div></article>
 
         <article class="manual-chapter" id="tracks"><div class="chapter-no">04</div><div>
@@ -194,11 +214,11 @@
           <p>Live Morph is the dedicated SWAROOP hardware page for moving between Kit A and Kit B while the sequence is running. This is a SWAROOP addition; it is not part of the inherited Bigorna button map.</p>
           <h3>Live Morph controls</h3>
           <table class="manual-table"><thead><tr><th>Control field</th><th>What it does</th></tr></thead><tbody><tr><td>A DESTINATION</td><td>The Kit A sound state.</td></tr><tr><td>B DESTINATION</td><td>The Kit B sound state.</td></tr><tr><td>MORPH AMOUNT</td><td>Moves between A and B from 0% to 100%.</td></tr><tr><td>MORPH INDICATOR</td><td>Shows the current position between the two kit states.</td></tr></tbody></table>
-          <p><strong>Button access:</strong> The dedicated MORPH page and its control layout are part of the SWAROOP specification. The exact key combination for opening the page and the exact button/knob actions for saving or recalling a morph state must be taken from the final SWAROOP implementation. I will not substitute a Bigorna shortcut for a new SWAROOP gesture.</p>
+          <p><strong>Button access:</strong> The dedicated MORPH page and its control layout are part of the public Build 137 feature set. The exact physical key combination for opening the page, and the button/knob actions for saving or recalling a morph state, must be verified against the Build 137 hardware image. The accessible SWAROOP firmware repository currently has no source files, so these gestures cannot be confirmed from code.</p>
           <h3>Conceptual control fields</h3>
           <table class="manual-table"><tbody><tr><th>A destination</th><td>Kit A endpoint</td></tr><tr><th>B destination</th><td>Kit B endpoint</td></tr><tr><th>Morph amount</th><td>Position between the A and B destinations, represented as 0–100%</td></tr><tr><th>Morph indicator</th><td>Visual indication of the current morph position</td></tr></tbody></table>
           <div class="note-panel"><b>HARDWARE ONLY</b><p>Live A/B morph performance, saving intermediate morph states and pattern chaining / Song Mode are hardware workflows. They must not be exposed as web-editor functions.</p></div>
-          <p>The exact knob assignments, save gesture and recall procedure for intermediate morph states must be confirmed against the relevant hardware build before being published as step-by-step instructions.</p>
+          <p>The exact save and recall gesture for intermediate morph states remains a Build 137 hardware-verification item.</p>
         </div></article>
 
         <article class="manual-chapter" id="lfo"><div class="chapter-no">09</div><div>
@@ -217,19 +237,19 @@
             <tr><td>DEPTH</td><td>Sets how far the LFO moves the destination. Negative depth reverses the movement; 0 turns it off.</td></tr>
           </tbody></table>
           <h3>SHIFT + SEQ — LFO RANDOM</h3><p>SHIFT + SEQ generates new LFO settings for the selected track. The inherited Bigorna behaviour places two or three LFOs on different destinations with newly chosen wave, speed, mode and depth. Confirm the exact SWAROOP implementation before relying on this action in a release build.</p>
-          <h3>BREAK LFO page — SWAROOP addition</h3><p>SWAROOP adds a separate Break LFO page alongside the three sound LFO pages. It controls rhythmic break effects rather than ordinary sound-parameter modulation.</p>
+          <h3>BREAK LFO page — SWAROOP addition</h3><p>Public Build 137 adds a separate Break LFO subpage alongside the three sound LFO pages. It controls rhythmic break effects rather than ordinary sound-parameter modulation.</p>
           <table class="manual-table"><thead><tr><th>Setting</th><th>SWAROOP options</th></tr></thead><tbody>
             <tr><td>WAVE</td><td>Sample & Hold, Random, Drift, Square, Sine, Triangle.</td></tr>
             <tr><td>DESTINATION</td><td>Whole Pattern, Track 1, Track 2, Track 3, Track 4, Track 5 or Track 6.</td></tr>
             <tr><td>DURATION</td><td>½ bar, 1 bar, 2 bars or 4 bars.</td></tr>
             <tr><td>BREAK REPEAT / PROBABILITY</td><td>Controls how often the break is triggered. The agreed probability value is the maximum probability at the positive LFO peak.</td></tr>
           </tbody></table>
-          <p><strong>Page order:</strong> The Break LFO page is a SWAROOP addition in the LFO/modulation area. Its exact position and the final SEQ/OCT page-navigation sequence should be checked against the installed SWAROOP build.</p>
+          <p><strong>Page order:</strong> The Break LFO page is a SWAROOP addition in the LFO/modulation area. The access path is SEQ into the LFO section, then onward to the Break LFO subpage. Confirm its precise cycle position on the public Build 137 image.</p>
         </div></article>
 
         <article class="manual-chapter" id="break-lfo"><div class="chapter-no">10</div><div>
           <p class="chapter-kicker">RHYTHMIC MODULATION / DEVELOPMENT FEATURE</p><h2>BREAK LFO</h2>
-          <p>Break LFO is a dedicated rhythmic modulation concept for applying break behaviour to the whole pattern or a selected track. It is documented here as a development feature; its availability depends on the firmware image installed.</p>
+          <p>Break LFO is a public Build 137 feature for applying rhythmic break behaviour to the whole pattern or a selected track. It is separate from the three sound LFOs.</p>
           <table class="manual-table"><thead><tr><th>Parameter</th><th>Defined options / behaviour</th></tr></thead><tbody>
             <tr><td>Waveforms</td><td>Sample & Hold, Random, Drift, Square, Sine, Triangle</td></tr>
             <tr><td>Destination</td><td>Whole Pattern, Track 1, Track 2, Track 3, Track 4, Track 5, Track 6</td></tr>
@@ -237,7 +257,7 @@
             <tr><td>Break repeat / probability</td><td>Probability control; ratio-style repeat options were also explored in development</td></tr>
           </tbody></table>
           <div class="note-panel"><b>PROBABILITY INTERPRETATION</b><p>The agreed probability model treats the control value as the maximum probability at the positive LFO peak. It is not the midpoint probability of the LFO sweep.</p></div>
-          <p><strong>Availability:</strong> Do not assume Break LFO is present in the public Build 136 firmware. Check the release notes for the exact build before following this section. Development overlays and private test builds are not equivalent to a public release.</p>
+          <p><strong>Availability:</strong> Break LFO is included in the public Build 137 feature set. It is not part of Build 136. Check the installed version if the page is not visible.</p>
         </div></article>
 
         <article class="manual-chapter" id="effects"><div class="chapter-no">11</div><div>
@@ -259,9 +279,8 @@
           <p class="chapter-kicker">RELEASE CONTROL</p><h2>BUILD STATUS</h2>
           <p>Manual instructions must always be read against the installed firmware version. Development branches and private test overlays may contain features that are not in the public release.</p>
           <table class="manual-table"><thead><tr><th>Build / feature</th><th>Documentation status</th></tr></thead><tbody>
-            <tr><td>Build 136</td><td>Identified as the intended public baseline in project notes.</td></tr>
-            <tr><td>Break LFO development</td><td>Tested in a development overlay; not to be assumed part of Build 136.</td></tr>
-            <tr><td>Later public releases</td><td>Update this manual only after the corresponding release is confirmed.</td></tr>
+            <tr><td>Build 136</td><td>Previous public baseline; does not include the public Build 137 Morph + Break LFO feature set.</td></tr>
+            <tr><td>Build 137</td><td>Planned public release: includes Live Morph and Break LFO alongside the SWAROOP six-track / 16-step architecture.</td></tr>
           </tbody></table>
           <p>For firmware files and source history, use the <a class="under-link" href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">SWAROOP firmware repository ↗</a>.</p>
         </div></article>
@@ -281,5 +300,5 @@
       </div>
     </section>
   </main>
-  <footer class="site-footer"><a class="brand-logo footer-brand" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><div class="footer-note"><p>SWAROOP / TECHNICAL USER MANUAL</p><p>Check the installed build before applying any instruction. This manual is updated as operating behaviour is verified.</p></div><div class="footer-links"><a href="../">PORTAL HOME ↗</a><a href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">FIRMWARE ↗</a></div><div class="footer-bottom"><span>© <span id="year"></span> SWAROOP</span><span>TECHNICAL DOCUMENTATION / REV 02</span><span>INDIA</span></div></footer>
+  <footer class="site-footer"><a class="brand-logo footer-brand" href="../" aria-label="SWAROOP home"><img src="../Swaroop%20Firmware%20Logo.png" alt="SWAROOP"></a><div class="footer-note"><p>SWAROOP / TECHNICAL USER MANUAL</p><p>Check the installed build before applying any instruction. This manual is updated as operating behaviour is verified.</p></div><div class="footer-links"><a href="../">PORTAL HOME ↗</a><a href="https://github.com/Sanathana0/SWAROOP" target="_blank" rel="noreferrer">FIRMWARE ↗</a></div><div class="footer-bottom"><span>© <span id="year"></span> SWAROOP</span><span>TECHNICAL DOCUMENTATION / REV 03</span><span>INDIA</span></div></footer>
 </body></html>
