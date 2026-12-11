@@ -18,26 +18,29 @@
 .chapter-kicker{margin:0 0 12px}
 .manual-chapter h2{font:800 clamp(36px,4.5vw,58px)/.92 var(--display);margin:0 0 20px;letter-spacing:-.025em}
 .manual-chapter h3{font:700 19px/1.1 var(--display);margin:28px 0 12px}
-.manual-chapter p,.manual-chapter li,.manual-chapter dd{font-size:12px;line-height:1.9;color:#535b54;max-width:780px}
+.manual-chapter p,.manual-chapter li,.manual-chapter dd{font-size:15px;line-height:1.85;color:#414941;max-width:820px}
 .manual-chapter p{margin:0 0 14px}
 .manual-chapter a{color:#426c09}
 .note-panel{background:#e7ebdc;border-left:4px solid var(--lime);padding:16px 19px;margin:22px 0;max-width:780px}
 .note-panel>b,.manual-callout span{font:9px var(--mono);letter-spacing:.1em}
-.note-panel p{font-size:11px;margin:7px 0 0}
+.note-panel p{font-size:14px;line-height:1.8;margin:7px 0 0}
 .manual-callout{border:1px solid var(--petrol);padding:16px 19px;margin:22px 0;max-width:780px}
 .manual-callout span{color:var(--petrol)}
-.manual-callout p{margin:7px 0 0}
-.manual-table{width:100%;max-width:850px;border-collapse:collapse;margin:18px 0 24px;font-size:11px;line-height:1.65}
+.manual-callout p{font-size:14px;line-height:1.8;margin:7px 0 0}
+.manual-table{width:100%;max-width:900px;border-collapse:collapse;margin:18px 0 24px;font-size:14px;line-height:1.7}
 .manual-table th,.manual-table td{text-align:left;vertical-align:top;padding:12px 13px;border-bottom:1px solid #d6d9ce}
-.manual-table thead th{font:9px var(--mono);letter-spacing:.07em;color:#65766d;background:#e9ece3}
-.manual-table tbody th{width:34%;font:500 10px var(--mono);color:#35443d}
+.manual-table thead th{font:11px var(--mono);letter-spacing:.07em;color:#52645a;background:#e9ece3}
+.manual-table tbody th{width:34%;font:500 12px var(--mono);color:#35443d}
 .manual-table td{color:#535b54}
 .manual-table tr td:first-child{font-weight:600;color:#343d36}
 .term-list{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0;margin:16px 0;max-width:780px}
 .term-list dt,.term-list dd{padding:9px 10px;border-bottom:1px solid #d6d9ce;margin:0}
-.term-list dt{font:10px var(--mono);color:#35443d}
+.term-list dt{font:12px var(--mono);color:#35443d}
 .procedure,.manual-list{padding-left:20px;margin:14px 0 20px;max-width:780px}
 .procedure li,.manual-list li{padding:4px 0 4px 5px}
 .manual-page .brand-logo img,.manual-page .footer-brand img{filter:none}
 @media(max-width:900px){.manual-content{grid-template-columns:1fr;gap:30px;padding:55px 7vw}.manual-index{position:static;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 16px;max-height:none;overflow:visible}.index-label{grid-column:1/-1}.manual-hero{padding-left:7vw;padding-right:7vw}.manual-hero-meta{left:7vw;right:7vw}.manual-chapter{grid-template-columns:30px minmax(0,1fr);gap:15px}}
-@media(max-width:560px){.manual-hero{min-height:470px}.manual-hero h1{font-size:clamp(68px,16vw,100px)}.manual-lead{font-size:12px}.manual-hero-meta,.manual-hero-bottom{font-size:7px}.manual-index{grid-template-columns:1fr 1fr}.manual-index a{font-size:8px}.manual-chapter h2{font-size:39px}.manual-chapter p,.manual-chapter li,.manual-chapter dd{font-size:11px}.manual-table{font-size:10px}.manual-table th,.manual-table td{padding:9px 7px}.manual-table thead th{font-size:8px}.term-list{grid-template-columns:105px minmax(0,1fr)}.term-list dt{font-size:9px}.manual-chapter{grid-template-columns:24px minmax(0,1fr);gap:10px}}
+@media(max-width:560px){.manual-hero{min-height:470px}.manual-hero h1{font-size:clamp(68px,16vw,100px)}.manual-lead{font-size:12px}.manual-hero-meta,.manual-hero-bottom{font-size:7px}.manual-index{grid-template-columns:1fr 1fr}.manual-index a{font-size:8px}.manual-chapter h2{font-size:39px}.manual-chapter p,.manual-chapter li,.manual-chapter dd{font-size:14px}.manual-table{font-size:13px}.manual-table th,.manual-table td{padding:9px 7px}.manual-table thead th{font-size:10px}.term-list{grid-template-columns:105px minmax(0,1fr)}.term-list dt{font-size:11px}.manual-chapter{grid-template-columns:24px minmax(0,1fr);gap:10px}}
+
+.key-name{display:inline-block;padding:3px 8px;margin:2px 3px 2px 0;border:1px solid #202522;border-radius:3px;font:600 12px var(--mono);white-space:nowrap;vertical-align:middle}.key-name.black{background:#171b19;color:#fff;border-color:#171b19}.key-name.white{background:#fff;color:#171b19;border-color:#9ba39a}
+@media(max-width:560px){.manual-chapter p,.manual-chapter li,.manual-chapter dd{font-size:13px}.manual-table{font-size:12px}.manual-table th,.manual-table td{padding:10px 8px}}
